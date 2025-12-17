@@ -1,0 +1,2 @@
+# IFCS_FormativeAssignment_December2025
+python terminal application
